@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "signals": [
+    {
+      "name": "string",
+      "family": "string",
+      "value": ["number", "boolean"],
+      "severity": {
+        "type": "number",
+        "minimum": 0.0,
+        "maximum": 1.0
+      },
+      "confidence": {
+        "type": "number",
+        "minimum": 0.0,
+        "maximum": 1.0
+      },
+      "provenance": "string",
+      "explanation": "string"
+    }
+  ]
+}

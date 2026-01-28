@@ -1,0 +1,7 @@
+{
+  "small_input_seconds": 0.000071,
+  "large_input_seconds": 0.000627,
+  "worst_case_seconds": 0.000485,
+  "max_input_size": 10000,
+  "environment": "Windows 11, Python 3.11"
+}
